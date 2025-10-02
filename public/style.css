@@ -15,4 +15,30 @@ button{padding:8px 12px;background:var(--brand);color:#fff;border:none;border-ra
 button:hover{opacity:.95}
 footer{margin-top:40px;border-top:1px solid var(--border);padding-top:16px}
 
+/* Auth pages */
+.auth-wrap{position:relative;display:grid;grid-template-columns:1fr;min-height:calc(100vh - 120px);align-items:center;justify-items:center;padding:32px}
+.auth-card{position:relative;width:100%;max-width:420px;background:#fff;border:1px solid var(--border);border-radius:16px;padding:28px;box-shadow:0 20px 40px rgba(0,0,0,.08)}
+.auth-title{margin:0 0 8px 0}
+.auth-brand{font-weight:800;margin-bottom:8px}
+.auth-form{margin-top:8px}
+.center{text-align:center}
+.btn-primary{background:linear-gradient(135deg,#8b5cf6,#ec4899)}
+.auth-side{display:none}
+.auth-bg{position:absolute;inset:0;background:radial-gradient(1200px 600px at 20% -20%, #f5f3ff, transparent), radial-gradient(1200px 600px at 120% 120%, #fff1f2, transparent);z-index:-2}
+.auth-gradient{position:absolute;inset:auto auto 0 0;height:320px;width:100%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.04));z-index:-1}
+
+/* Fun coffee deco (minimal perf impact) */
+.cup{position:absolute;bottom:60px;right:60px;width:80px;height:50px;background:#fff;border:2px solid #ddd;border-bottom-left-radius:16px;border-bottom-right-radius:16px;border-top-left-radius:8px;border-top-right-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.saucer{position:absolute;bottom:48px;right:54px;width:100px;height:12px;background:#eee;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.steam,.steam:before,.steam:after{position:absolute;content:"";bottom:120px;right:95px;width:6px;height:6px;border-radius:50%;background:rgba(139,92,246,.35);filter:blur(3px);animation:steam 3s infinite ease-in-out}
+.steam:before{right:-8px;bottom:6px;animation-delay:.3s}
+.steam:after{right:8px;bottom:10px;animation-delay:.6s}
+@keyframes steam{0%{transform:translateY(0) scale(1)}100%{transform:translateY(-30px) scale(.8);opacity:0}}
+
+/* Responsive */
+@media (min-width:900px){
+  .auth-wrap{grid-template-columns:1fr 1fr}
+  .auth-side{display:block;max-width:520px}
+}
+
 
